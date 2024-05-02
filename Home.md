@@ -11,40 +11,6 @@ The Health Monitoring System API is a Flask-based RESTful API designed to suppor
 - **Report Generation**: Asynchronously generate patient reports.
 - **User Management**: Administer user accounts and roles.
 
-## Getting Started
-
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
-
-### Prerequisites
-
-You need to have the following installed:
-
-- Python 3.8+
-- Pip (Python package manager)
-- Docker
-
-### Installing
-
-A step-by-step series of examples that tell you how to get a development environment running.
-
-Clone the repository to your local machine:
-
-```sh
-git clone https://yourrepository.com/yourproject.git
-cd yourproject
-pip install -r requirements.txt
-flask db upgrade
-flask python ./app.py
-```
-
-On local machine you can test the api modules with a simple client. Run "flask python ./app.py" on one terminal and ./client.py on a different terminal
-
-Or using Docker:
-```sh
-docker build -t health-monitoring-system .
-docker run -d -p 5000:5000 health-monitoring-system
-```
-
 ## Endpoints
 
 ### Authentication
